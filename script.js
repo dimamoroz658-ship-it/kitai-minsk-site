@@ -1,6 +1,6 @@
 // После создания отдельного Worker укажем здесь его публичный URL.
 // Не вставляйте сюда BOT_TOKEN или другие секреты.
-const TELEGRAM_WORKER_URL = "";
+const TELEGRAM_WORKER_URL = "https://morozchina-leads.dimamoroz658.workers.dev";
 
 const form = document.getElementById("lead-form");
 const message = document.getElementById("form-message");
