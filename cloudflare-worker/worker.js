@@ -1,11 +1,15 @@
-const ALLOWED_ORIGIN = "https://kitai-minsk-site.pages.dev";
+const ALLOWED_ORIGINS = [
+  "https://kitai-minsk-site.pages.dev",
+  "https://morozchina.pages.dev",
+  "https://morozchina.netlify.app"
+];
 
 function json(data, status, origin) {
   return new Response(JSON.stringify(data), {
     status,
     headers: {
       "Content-Type": "application/json; charset=utf-8",
-      "Access-Control-Allow-Origin": origin || ALLOWED_ORIGIN,
+      "Access-Control-Allow-Origin": origin,
       "Access-Control-Allow-Methods": "POST, OPTIONS",
       "Access-Control-Allow-Headers": "Content-Type",
       "Vary": "Origin"
@@ -17,15 +21,15 @@ export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
 
-    if (origin !== ALLOWED_ORIGIN) {
-      return json({ ok: false, error: "Origin not allowed" }, 403, ALLOWED_ORIGIN);
+    if (!ALLOWED_ORIGINS.includes(origin)) {
+      return json({ ok: false, error: "Origin not allowed" }, 403, "null");
     }
 
     if (request.method === "OPTIONS") {
       return new Response(null, {
         status: 204,
         headers: {
-          "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
+          "Access-Control-Allow-Origin": origin,
           "Access-Control-Allow-Methods": "POST, OPTIONS",
           "Access-Control-Allow-Headers": "Content-Type",
           "Access-Control-Max-Age": "86400",
@@ -35,18 +39,18 @@ export default {
     }
 
     if (request.method !== "POST") {
-      return json({ ok: false, error: "Method not allowed" }, 405, ALLOWED_ORIGIN);
+      return json({ ok: false, error: "Method not allowed" }, 405, origin);
     }
 
     if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_CHAT_ID) {
-      return json({ ok: false, error: "Worker is not configured" }, 500, ALLOWED_ORIGIN);
+      return json({ ok: false, error: "Worker is not configured" }, 500, origin);
     }
 
     let body;
     try {
       body = await request.json();
     } catch {
-      return json({ ok: false, error: "Invalid JSON" }, 400, ALLOWED_ORIGIN);
+      return json({ ok: false, error: "Invalid JSON" }, 400, origin);
     }
 
     const contact = typeof body.contact === "string" ? body.contact.trim() : "";
@@ -58,7 +62,7 @@ export default {
     ];
 
     if (!contact || contact.length > 200 || !allowedGoals.includes(goal)) {
-      return json({ ok: false, error: "Invalid form data" }, 400, ALLOWED_ORIGIN);
+      return json({ ok: false, error: "Invalid form data" }, 400, origin);
     }
 
     const text = [
@@ -85,12 +89,12 @@ export default {
 
       const result = await telegramResponse.json();
       if (!telegramResponse.ok || !result.ok) {
-        return json({ ok: false, error: "Telegram delivery failed" }, 502, ALLOWED_ORIGIN);
+        return json({ ok: false, error: "Telegram delivery failed" }, 502, origin);
       }
 
-      return json({ ok: true }, 200, ALLOWED_ORIGIN);
+      return json({ ok: true }, 200, origin);
     } catch {
-      return json({ ok: false, error: "Notification failed" }, 502, ALLOWED_ORIGIN);
+      return json({ ok: false, error: "Notification failed" }, 502, origin);
     }
   }
 };
