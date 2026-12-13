@@ -22,3 +22,15 @@
 .footer-price b{font-size:14px;color:var(--ink)}
 .submit-button .button-price{margin-right:2px}
 @media(max-width:560px){.hero-actions .button{gap:10px;padding:0 14px;font-size:10px}.button-price del{font-size:9px}.button-price b{font-size:11px}.footer-price{width:100%;order:4}}
+
+
+/* Author section */
+.author-section{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(38px,7vw,88px);align-items:center;padding-top:20px;padding-bottom:105px}
+.author-photo-wrap{position:relative;max-width:430px;justify-self:center;width:100%;overflow:hidden;border-radius:16px;background:#17242b}
+.author-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 42%}
+.author-photo-caption{position:absolute;left:16px;bottom:16px;padding:10px 12px;border:1px solid #ffffff35;border-radius:6px;background:#101820d9;color:#fff;font-size:8px;font-weight:800;letter-spacing:.14em}
+.author-copy h2{margin:16px 0;font-size:clamp(32px,4vw,46px);line-height:1.13;letter-spacing:-.05em}
+.author-copy h3{margin:22px 0 14px;font-size:16px;line-height:1.5;letter-spacing:-.02em}
+.author-copy p{max-width:560px;color:var(--muted);font-size:13px;line-height:1.85}
+@media(max-width:850px){.author-section{grid-template-columns:1fr;gap:32px;padding-bottom:80px}.author-photo-wrap{max-width:430px;justify-self:start}.author-copy{max-width:650px}}
+@media(max-width:560px){.author-section{padding-top:0;padding-bottom:70px}.author-photo-wrap{max-width:100%}.author-copy h2{font-size:34px}}
