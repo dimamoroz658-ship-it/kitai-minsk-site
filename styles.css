@@ -202,3 +202,103 @@ h1 em{color:#9b654d;font-style:italic}
  .footer-price{width:100%;order:4}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+
+/* MOROZCHINA — black & orange industrial direction */
+:root{--ink:#f4f2ee;--muted:#a5a5a5;--paper:#090909;--line:#292929;--lime:#ff5a1f;--dark:#101010;--white:#f4f2ee}
+html{background:#090909;scroll-padding-top:82px}
+body{background:#090909;color:#f4f2ee;font-family:Manrope,Arial,sans-serif}
+.section-wrap{width:min(1320px,calc(100% - 72px))}
+.topbar{height:82px;padding:0 max(36px,calc((100% - 1320px)/2));background:#080808;border-bottom:1px solid #252525;color:#f5f5f5}
+.brand{font-size:12px;letter-spacing:.13em}
+.brand-mark{width:34px;height:34px;border-radius:0;background:#ff5a1f;color:#080808;font-family:Manrope,sans-serif;font-weight:900}
+.top-link{border:1px solid #494949;border-radius:40px;padding:11px 18px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.top-link:hover{background:#ff5a1f;color:#090909;border-color:#ff5a1f}
+.hero{position:relative;display:block;min-height:940px;padding-top:74px;padding-bottom:75px;overflow:hidden}
+.hero-copy{position:relative;z-index:2;width:100%;max-width:none}
+.eyebrow{color:#ff6a32;font-size:9px;letter-spacing:.22em}
+.eyebrow-dot{background:#ff5a1f}
+h1{max-width:1120px;margin:35px 0 26px;color:#f7f7f7;font-family:Manrope,Arial,sans-serif;font-size:clamp(58px,8.5vw,116px);font-weight:900;line-height:.91;letter-spacing:-.075em;text-transform:uppercase}
+h1 em{display:block;color:#f7f7f7;font-style:normal}
+.hero-lead{max-width:450px;color:#c0c0c0;font-size:13px;line-height:1.8}
+.hero-actions{gap:22px;margin-top:25px}
+.button{min-height:52px;padding:0 20px;border-radius:2px;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.button-primary{background:#ff5a1f;color:#080808}
+.button-primary:hover{background:#ff7444}
+.button-price del{color:#1b1b1b;opacity:.65}
+.text-link{color:#f2f2f2;border-bottom:1px solid #777;padding-bottom:5px;font-size:10px;text-transform:uppercase}
+.hero-note{color:#b4b4b4;font-size:9px;letter-spacing:.04em}
+.check{background:#ff5a1f;color:#080808;border-radius:0}
+.hero-visual{position:absolute;z-index:1;left:0;right:0;top:245px;width:100%;height:650px;margin:0;border-radius:0;background:#101010 url('https://shipped.com/img/wallpapers/orange-container-on-black-back.jpg') center 53%/cover no-repeat;box-shadow:none;overflow:hidden}
+.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#090909 0%,#09090908 23%,#09090900 68%,#090909 100%);pointer-events:none}
+.visual-grid,.route-label,.route-line,.parcel,.floating-card,.visual-caption{display:none!important}
+.trust-strip{position:relative;z-index:2;min-height:116px;padding:25px max(36px,calc((100% - 1320px)/2));grid-template-columns:repeat(4,1fr);background:#111;border-top:1px solid #292929;border-bottom:1px solid #292929;color:#f5f5f5}
+.trust-strip div{border-color:#393939}
+.trust-strip b{font-family:Manrope,Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:-.03em}
+.trust-strip span{color:#a5a5a5;font-size:9px;letter-spacing:.08em;text-transform:uppercase}
+.section{padding-top:110px;padding-bottom:115px}
+.section-heading h2,.split-info h2,.faq-layout h2,.order-copy h2{color:#f5f5f5;font-family:Manrope,Arial,sans-serif;font-weight:800;letter-spacing:-.055em;text-transform:uppercase}
+.section-heading>p,.muted{color:#a6a6a6}
+.material-card{background:#111;border:1px solid #303030;border-radius:0}
+.material-main{background:#17100d;border-color:#ff5a1f}
+.material-number,.card-foot{color:#ff7849}
+.material-icon,.material-main .material-icon{background:#ff5a1f;color:#090909;border-radius:0}
+.material-card h3{color:#f5f5f5;font-family:Manrope,Arial,sans-serif;font-size:16px;font-weight:800;text-transform:uppercase}
+.material-card p{color:#aaa}
+.dark-section{background:#111;border-top:1px solid #292929;border-bottom:1px solid #292929}
+.light-heading .eyebrow,.route-tag{color:#ff6a32}
+.light-heading h2{color:#f5f5f5}
+.light-heading>p,.step p,.route-options p{color:#aaa}
+.step{border-color:#414141}
+.step>span,.audience-list span{color:#ff5a1f}
+.step h3,.route-options h3{color:#f5f5f5;font-family:Manrope,Arial,sans-serif;font-weight:800;text-transform:uppercase}
+.route-options>div{border:1px solid #383838;border-radius:0;background:#171717}
+.audience-list{border-color:#333}
+.audience-list>div{border-color:#333}
+.audience-list p{color:#eee}
+.faq-section{background:#111;border-top:1px solid #292929}
+.faq-list details,.faq-list details:first-child{border-color:#383838}
+.faq-list summary{color:#f5f5f5}
+.faq-list summary span{color:#ff5a1f}
+.faq-list details p{color:#aaa}
+.order-section{color:#f5f5f5}
+.order-copy>p{color:#aaa}
+.sale-price{background:#141414;border:1px solid #393939;border-radius:0}
+.sale-badge{background:#ff5a1f;color:#090909;border-radius:0}
+.sale-discount,.included li:before{color:#ff5a1f}
+.old-price,.sale-caption{color:#aaa}
+.new-price{color:#f5f5f5;font-family:Manrope,Arial,sans-serif;font-weight:900}
+.included li{color:#ccc}
+.lead-form{background:#111;border:1px solid #383838;border-radius:0;box-shadow:none}
+.lead-form h3{color:#f5f5f5;font-family:Manrope,Arial,sans-serif;font-weight:800;text-transform:uppercase}
+.lead-form>p,.consent,.lead-form small{color:#aaa}
+.lead-form>label:not(.consent){color:#eee}
+.lead-form input[type=text],.lead-form select{background:#090909;border:1px solid #444;border-radius:0;color:#f5f5f5}
+.lead-form input:focus,.lead-form select:focus{border-color:#ff5a1f}
+.consent input{accent-color:#ff5a1f}
+.footer{background:#080808;border-color:#333}
+.footer-inner>span,.footer-inner>a:last-child{color:#aaa}
+.footer-price b{color:#f5f5f5}
+@media(max-width:850px){
+ .section-wrap{width:calc(100% - 48px)}
+ .hero{min-height:850px;padding-top:60px}
+ .hero-visual{top:270px;height:560px}
+ .hero-copy{max-width:100%}
+}
+@media(max-width:600px){
+ .section-wrap{width:calc(100% - 36px)}
+ .topbar{height:68px;padding:0 18px}
+ .hero{min-height:780px;padding-top:48px;padding-bottom:50px}
+ h1{font-size:clamp(47px,12vw,70px);line-height:.94;margin:27px 0 20px}
+ .hero-lead{font-size:11px;max-width:330px}
+ .hero-visual{top:290px;height:460px;background-position:55% center}
+ .hero-actions{gap:14px}
+ .hero-actions .button{min-height:48px}
+ .hero-note{max-width:310px;line-height:1.7}
+ .trust-strip{padding:22px 18px;gap:20px}
+ .trust-strip b{font-size:13px}
+ .trust-strip span{font-size:7px}
+ .section{padding-top:76px;padding-bottom:80px}
+ .material-card{background:#111}
+ .order-section{padding-top:78px;padding-bottom:80px}
+}
