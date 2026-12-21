@@ -344,3 +344,26 @@ h1 em{display:block}
   display:none!important;
 }
 .button{gap:0}
+
+
+/* Increase muted copy size for comfortable reading */
+.hero-lead{font-size:16px;line-height:1.85}
+.hero-note{font-size:12px;line-height:1.75}
+.trust-strip span{font-size:11px;line-height:1.5}
+.section-heading>p,.muted,.order-copy>p{font-size:15px;line-height:1.85}
+.material-card p,.step p,.route-options p,.faq-list details p{
+  font-size:13px;
+  line-height:1.8;
+}
+.lead-form>p,.consent,.lead-form small,.included li{
+  font-size:12px;
+  line-height:1.7;
+}
+@media(max-width:600px){
+  .hero-lead{font-size:14px;line-height:1.75}
+  .hero-note{font-size:11px}
+  .trust-strip span{font-size:9px}
+  .section-heading>p,.muted,.order-copy>p{font-size:13px}
+  .material-card p,.step p,.route-options p,.faq-list details p{font-size:12px}
+  .lead-form>p,.consent,.lead-form small,.included li{font-size:11px}
+}
