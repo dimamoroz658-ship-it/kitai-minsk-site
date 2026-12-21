@@ -302,3 +302,23 @@ h1 em{display:block;color:#f7f7f7;font-style:normal}
  .material-card{background:#111}
  .order-section{padding-top:78px;padding-bottom:80px}
 }
+
+
+/* Hero headline readability: Russian, deliberate line breaks, responsive sizing */
+h1{
+  max-width:1120px;
+  font-size:clamp(48px,7.4vw,104px);
+  line-height:1.02;
+  letter-spacing:-.065em;
+  overflow-wrap:normal;
+}
+h1 em{display:block}
+@media(max-width:600px){
+  h1{
+    max-width:100%;
+    font-size:clamp(35px,9.8vw,54px);
+    line-height:1.06;
+    letter-spacing:-.055em;
+  }
+  h1 em{margin-top:5px}
+}
